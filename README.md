@@ -1,39 +1,30 @@
 # DevHub Dashboard
 
-Aplicação web desenvolvida para explorar a construção de um dashboard modular, com ênfase em tipagem estática, separação de responsabilidades e gerenciamento de estado global.  
-O projeto aborda desde o consumo de uma API externa até a modelagem dos dados e a validação do comportamento da aplicação por meio de testes automatizados.
+A modular dashboard built to practise static typing, separation of concerns and global state management. It covers the whole path from consuming an external API, to modelling the data, to checking the app's behaviour with automated tests.
 
-## Stack utilizada
+## Stack
 
 - **Next.js 15** (App Router)
 - **React 19**
 - **TypeScript**
-- **Zustand** (estado global)
-- **styled-components** (estilização e theming)
-- **Axios** (requisições HTTP)
-- **Jest + Testing Library** (testes unitários)
+- **Zustand** (global state)
+- **styled-components** (styling and theming)
+- **Axios** (HTTP requests)
+- **Jest + Testing Library** (unit tests)
 
-## Funcionalidades
+## Features
 
-- Consumo de dados a partir da API pública `jsonplaceholder.typicode.com`;
-- Mapeamento e tipagem dos dados em um modelo `Dev` utilizando TypeScript;
-- Filtro de desenvolvedores por perfil: `frontend`, `backend` e `fullstack`;
-- Favoritar e desfavoritar desenvolvedores utilizando **estado global com Zustand**;
-- Alternância de tema **claro/escuro** com **styled-components** + Zustand;
-- Testes unitários de componente (`DevCard`) e de store (`DevStore`).
+- Fetches data from the public API `jsonplaceholder.typicode.com`
+- Maps the response into a typed `Dev` model with TypeScript
+- Filters developers by profile: `frontend`, `backend` and `fullstack`
+- Favourite / unfavourite developers with **global state in Zustand**
+- **Light / dark theme** toggle with styled-components + Zustand
+- Unit tests for a component (`DevCard`) and for the store (`DevStore`)
 
-## Executando o projeto localmente
+## Run locally
 
 ```bash
-# instalar dependências
-npm install
-
-# iniciar o servidor de desenvolvimento
-npm run dev
-
-# acessar no navegador
-# http://localhost:3000
-
-# executar os testes
-npm test
-
+npm install     # install dependencies
+npm run dev     # start the dev server at http://localhost:3000
+npm test        # run the tests
+```
